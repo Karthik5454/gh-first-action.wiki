@@ -214,12 +214,6 @@ Revisions allow you to safely make non-breaking changes to your API. Developers 
 
   - Make sure that you modify the variable accordingly. When you delete a Revision, make sure that the version is not current. discuss internally before deleting any revision.
  
-### Best Practices
-
-- Use descriptive names for revisions to easily identify their purpose and stage (e.g., `v1-beta`, `v2-staging`).
-  
-- Document changes and reasons for creating new revisions to track modifications effectively.
-
 ### Versions
 
 ### What are Versions?
